@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --accent: #7c3aed; /* violet */
+}
+
+html, body, #root { height: 100%; }
+
+/* Focus styles */
+:where(a, button, input, textarea, select) {
+  @apply focus:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-white;
+}
+
+/* Container utility */
+.container { @apply mx-auto px-4 sm:px-6 lg:px-8; }

@@ -1,0 +1,22 @@
+# Node / Vite / React project ignores
+node_modules/
+dist/
+.vite/
+
+# Logs and debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Env files
+.env
+.env.*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Tooling
+.vercel
+.netlify
+coverage/
